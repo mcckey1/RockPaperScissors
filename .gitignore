@@ -40,3 +40,6 @@ Thumbs.db
 /.vs/RockPaperScissors/FileContentIndex
 /.vs
 /RockPaperScissors/bin/Debug/net6.0
+
+# Gradle wrapper for the Android app must be committed
+!ColourMatch/gradle/wrapper/gradle-wrapper.jar

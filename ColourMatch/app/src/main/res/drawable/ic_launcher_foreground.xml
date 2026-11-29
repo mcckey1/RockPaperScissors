@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- shirt -->
+    <path android:fillColor="#F4F4F4"
+        android:pathData="M38,30 L70,30 L54,78 Z" />
+    <!-- tie knot -->
+    <path android:fillColor="#B0283C"
+        android:pathData="M49,32 L59,32 L57,40 L51,40 Z" />
+    <!-- tie blade -->
+    <path android:fillColor="#B0283C"
+        android:pathData="M51,40 L57,40 L61,66 L54,74 L47,66 Z" />
+    <!-- lapels -->
+    <path android:fillColor="#2E4372"
+        android:pathData="M38,30 L54,78 L30,56 Z" />
+    <path android:fillColor="#2E4372"
+        android:pathData="M70,30 L54,78 L78,56 Z" />
+</vector>
