@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YouTube Audio Downloader</title>
+<style>
+  :root { --bg:#f6f6f4; --card:#fff; --ink:#1d1d1b; --muted:#6b6b66; --accent:#c4302b; --line:#e3e3df; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#161615; --card:#21211f; --ink:#eeeeea; --muted:#9a9a94; --line:#33332f; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width:640px; margin:48px auto; padding:0 20px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; }
+  p.sub { color:var(--muted); margin:0 0 24px; }
+  form, .job { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px; }
+  input[type=url], select { width:100%; padding:10px 12px; border:1px solid var(--line); border-radius:8px; font:inherit; background:var(--bg); color:var(--ink); }
+  .row { display:flex; gap:12px; margin-top:12px; align-items:end; flex-wrap:wrap; }
+  .row label { flex:1; min-width:120px; font-size:.85rem; color:var(--muted); }
+  .check { display:flex; gap:6px; align-items:center; font-size:.9rem; margin-top:12px; color:var(--muted); }
+  button { padding:10px 20px; border:0; border-radius:8px; background:var(--accent); color:#fff; font:inherit; font-weight:600; cursor:pointer; }
+  button:disabled { opacity:.6; cursor:default; }
+  .jobs { display:flex; flex-direction:column; gap:12px; margin-top:20px; }
+  .job .title { font-weight:600; word-break:break-word; }
+  .job .state { color:var(--muted); font-size:.9rem; }
+  .bar { height:6px; background:var(--line); border-radius:3px; overflow:hidden; margin:8px 0; }
+  .bar div { height:100%; width:0; background:var(--accent); transition:width .3s; }
+  .job a { display:block; color:var(--accent); font-size:.9rem; }
+  .err { color:var(--accent); }
+  .warn { background:#fff3cd; color:#664d03; padding:10px 14px; border-radius:8px; margin-bottom:16px; }
+  small.note { display:block; color:var(--muted); margin-top:24px; font-size:.8rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>YouTube Audio Downloader</h1>
+  <p class="sub">Paste a video link to save its audio track.</p>
+  {% if not ffmpeg %}<div class="warn">ffmpeg was not found on your PATH. Install it before downloading.</div>{% endif %}
+  <form id="form">
+    <input type="url" id="url" placeholder="https://www.youtube.com/watch?v=..." required>
+    <div class="row">
+      <label>Format
+        <select id="format">{% for f in formats %}<option>{{ f }}</option>{% endfor %}</select>
+      </label>
+      <label>Quality (kbps)
+        <select id="quality">{% for q in qualities %}<option {{ 'selected' if q == '192' }}>{{ q }}</option>{% endfor %}</select>
+      </label>
+      <button id="go">Download</button>
+    </div>
+    <label class="check"><input type="checkbox" id="playlist"> Download the whole playlist if the link has one</label>
+  </form>
+  <div class="jobs" id="jobs"></div>
+  <small class="note">Only download content you own or have permission to save. Files are also kept in the app's <code>downloads</code> folder.</small>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const labels = { queued:"Queued…", downloading:"Downloading…", converting:"Converting…", done:"Done", error:"Failed" };
+
+$("form").addEventListener("submit", async e => {
+  e.preventDefault();
+  $("go").disabled = true;
+  try {
+    const res = await fetch("/download", { method:"POST", headers:{ "Content-Type":"application/json" },
+      body: JSON.stringify({ url:$("url").value, format:$("format").value, quality:$("quality").value, playlist:$("playlist").checked }) });
+    const data = await res.json();
+    if (!res.ok) { alert(data.error); return; }
+    $("url").value = "";
+    track(data.id);
+  } finally { $("go").disabled = false; }
+});
+
+function track(id) {
+  const el = document.createElement("div");
+  el.className = "job";
+  el.innerHTML = '<div class="title"></div><div class="bar"><div></div></div><div class="state"></div><div class="files"></div>';
+  $("jobs").prepend(el);
+  const tick = async () => {
+    const j = await (await fetch("/status/" + id)).json();
+    el.querySelector(".title").textContent = j.title;
+    el.querySelector(".bar div").style.width = (j.state === "done" ? 100 : (j.percent ?? 0)) + "%";
+    const st = el.querySelector(".state");
+    st.textContent = j.error ? labels.error + ": " + j.error : labels[j.state] + (j.state === "downloading" && j.percent != null ? " " + j.percent + "%" : "");
+    st.classList.toggle("err", !!j.error);
+    const files = el.querySelector(".files");
+    files.replaceChildren(...j.files.map((name, i) => {
+      const a = document.createElement("a");
+      a.href = `/file/${id}/${i}`; a.textContent = "⬇ " + name; return a;
+    }));
+    if (j.state !== "done" && j.state !== "error") setTimeout(tick, 800);
+  };
+  tick();
+}
+</script>
+</body>
+</html>
