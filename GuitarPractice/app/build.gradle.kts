@@ -43,7 +43,7 @@ android {
             all {
                 it.maxHeapSize = "2g"
                 it.maxParallelForks = (Runtime.getRuntime().availableProcessors() - 1).coerceIn(1, 3)
-                // Lets screenshot tests be written somewhere: ./gradlew test -Pscreenshots=/some/dir
+                // Keeps screenshots from the UI tests: ./gradlew test -Pscreenshots=/some/dir
                 (project.findProperty("screenshots") as String?)?.let { dir ->
                     it.systemProperty("screenshots.dir", dir)
                 }

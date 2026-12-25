@@ -52,7 +52,7 @@ class ProgressTest {
         assertEquals(52, next(Rating.STRUGGLED, 60))
         assertEquals(100, next(Rating.NAILED, 98))
         assertEquals(110, next(Rating.NAILED, 110))
-        assertEquals(40, next(Rating.STRUGGLED, 42))
+        assertEquals(30, next(Rating.STRUGGLED, 33))
     }
 
     @Test

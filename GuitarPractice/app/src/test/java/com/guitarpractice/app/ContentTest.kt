@@ -6,6 +6,7 @@ import com.guitarpractice.app.domain.Exercise
 import com.guitarpractice.app.domain.Guitar
 import com.guitarpractice.app.domain.GuitarChoice
 import com.guitarpractice.app.domain.Level
+import com.guitarpractice.app.domain.Progress
 import com.guitarpractice.app.domain.Skill
 import com.guitarpractice.app.domain.Slur
 import com.guitarpractice.app.domain.Theory
@@ -43,7 +44,10 @@ class ContentTest {
             assertTrue("has text", (it.steps + it.title + it.goal + it.tip).none(String::isBlank))
             assertTrue("minutes", it.minutes in 3..15)
             assertTrue("guitars", it.guitars.isNotEmpty())
-            it.tempo?.let { tempo -> assertTrue("tempo rises", tempo.start < tempo.target) }
+            it.tempo?.let { tempo ->
+                assertTrue("tempo rises", tempo.start < tempo.target)
+                assertTrue("metronome covers it", tempo.start >= Progress.MIN_BPM && tempo.target <= Progress.MAX_BPM)
+            }
             if (it.strum != null) assertTrue("strumming has a tempo", it.tempo != null)
             assertTrue("one notation only", it.tab == null || it.strum == null)
         }

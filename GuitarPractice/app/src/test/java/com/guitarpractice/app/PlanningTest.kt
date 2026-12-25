@@ -1,7 +1,6 @@
 package com.guitarpractice.app
 
 import com.guitarpractice.app.domain.ExerciseStats
-import com.guitarpractice.app.domain.Guitar
 import com.guitarpractice.app.domain.GuitarChoice
 import com.guitarpractice.app.domain.Level
 import com.guitarpractice.app.domain.Plan
@@ -54,11 +53,11 @@ class PlanGeneratorTest {
     }
 
     @Test
-    fun `a plan for both guitars has something specific to each`() {
-        for (level in Level.entries) for (seed in 1..50) {
-            val settings = Settings(guitar = GuitarChoice.BOTH, level = level, sessionMinutes = 20)
+    fun `a plan has something specific to each chosen guitar`() {
+        for (choice in GuitarChoice.entries) for (level in Level.entries) for (seed in 1..50) {
+            val settings = Settings(guitar = choice, level = level, sessionMinutes = 20)
             val chosen = exercises(PlanGenerator(catalogue.all, Random(seed)).generate(settings, emptyMap(), MONDAY))
-            assertEquals("$level seed $seed: ${chosen.map { it.id }}", Guitar.entries.toSet(),
+            assertEquals("$choice $level seed $seed: ${chosen.map { it.id }}", choice.guitars,
                 chosen.mapNotNull { it.onlyFor }.toSet())
         }
     }

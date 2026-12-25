@@ -28,7 +28,7 @@ object Progress {
     /** Share of a level that has to be mastered before moving up is suggested. */
     const val LEVEL_UP_SHARE = 0.7
 
-    const val MIN_BPM = 40
+    const val MIN_BPM = 30
     const val MAX_BPM = 240
 
     fun stats(exercise: Exercise, entries: List<PracticeEntry>): ExerciseStats? {

@@ -100,10 +100,10 @@ data class Exercise(
     fun suits(choice: GuitarChoice) = guitars.any { it in choice.guitars }
 }
 
-enum class Rating(val label: String) {
-    STRUGGLED("Struggled"),
-    GETTING_THERE("Getting there"),
-    NAILED("Nailed it"),
+enum class Rating(val label: String, val description: String) {
+    STRUGGLED("Struggled", "It kept falling apart."),
+    GETTING_THERE("Getting there", "Mostly fine, with a few stumbles."),
+    NAILED("Nailed it", "Clean and relaxed from start to finish."),
 }
 
 data class PracticeEntry(

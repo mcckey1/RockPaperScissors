@@ -22,15 +22,16 @@ class PlanGenerator(private val catalogue: List<Exercise>, private val random: R
     ): List<PlanItem> {
         val picker = Picker(settings, stats, today, previous)
         val chosen = mutableListOf<Exercise>()
-        // With both guitars selected, take turns so that neither is left out.
-        val turns = Guitar.entries.shuffled(random).toMutableList()
+        // Every plan includes something written specially for each guitar the player has chosen.
+        val turns = settings.guitar.guitars.shuffled(random).toMutableList()
 
         for (slot in slots(settings, stats, today)) {
             val canBeSpecific = slot in Skill.core || slot == Skill.REPERTOIRE
-            val turn = if (settings.guitar == GuitarChoice.BOTH && canBeSpecific) turns.firstOrNull() else null
+            val turn = if (canBeSpecific) turns.firstOrNull() else null
             val forTurn = turn?.let { picker.pickFor(it, slot, chosen) ?: picker.pickAnyCoreFor(it, chosen) }
             if (forTurn != null) turns.remove(turn)
-            chosen += forTurn ?: picker.pick(slot, chosen) ?: picker.pickAnyCore(chosen) ?: continue
+            chosen += forTurn ?: picker.pick(slot, chosen) ?: picker.pickAnyCore(chosen)
+                ?: picker.pickEasier(slot, chosen) ?: continue
         }
         return share(settings.sessionMinutes, chosen)
     }
@@ -49,6 +50,7 @@ class PlanGenerator(private val catalogue: List<Exercise>, private val random: R
         val pick = old?.onlyFor?.let { picker.pickFor(it, old.skill, planned) }
             ?: old?.let { picker.pick(it.skill, planned) }
             ?: picker.pickAnyCore(planned)
+            ?: old?.let { picker.pickEasier(it.skill, planned) }
         return pick?.let { PlanItem(it.id, items[index].minutes) }
     }
 
@@ -113,16 +115,17 @@ class PlanGenerator(private val catalogue: List<Exercise>, private val random: R
         fun pickAnyCore(taken: List<Exercise>): Exercise? =
             Skill.core.shuffled(random).firstNotNullOfOrNull { pick(it, taken) }
 
+        /** Something at the current level, or now and then a review from the one below. Null if both are used up. */
         fun pick(skill: Skill, taken: List<Exercise>): Exercise? {
             val free = free(skill, taken)
             val atLevel = free.filter { it.level == settings.level }
             val below = free.filter { it.level == settings.level.previous && worthReviewing(it) }
-            return when {
-                atLevel.isEmpty() -> free
-                below.isNotEmpty() && random.nextDouble() < REVIEW_CHANCE -> below
-                else -> atLevel
-            }.weighted(::weight)
+            val review = below.isNotEmpty() && (atLevel.isEmpty() || random.nextDouble() < REVIEW_CHANCE)
+            return (if (review) below else atLevel).weighted(::weight)
         }
+
+        /** The last resort, for when everything at the current level is already in the plan. */
+        fun pickEasier(skill: Skill, taken: List<Exercise>): Exercise? = free(skill, taken).weighted(::weight)
 
         private fun free(skill: Skill, taken: List<Exercise>) = pool.filter { it.skill == skill && it !in taken }
 
