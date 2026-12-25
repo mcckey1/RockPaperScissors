@@ -97,7 +97,7 @@ class AudioTrackPlayer : Player {
             )
             .setAudioFormat(format)
             .setTransferMode(AudioTrack.MODE_STREAM)
-            .setBufferSizeInBytes(maxOf(minimum, CHUNK_FRAMES * 4 * Float.SIZE_BYTES))
+            .setBufferSizeInBytes(maxOf(minimum, CHUNK_FRAMES * 8 * Float.SIZE_BYTES))
             .build()
     }
 

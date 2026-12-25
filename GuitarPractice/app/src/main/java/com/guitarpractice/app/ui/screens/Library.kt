@@ -29,6 +29,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -110,6 +111,12 @@ fun LibraryScreen(model: LibraryViewModel, onOpen: (String) -> Unit) {
     val state by model.state.collectAsStateWithLifecycle()
     val current = state ?: return
     val filter = current.filter
+    // The field keeps its own text: results arrive a moment later, which would make fast typing skip.
+    var query by rememberSaveable { mutableStateOf(filter.query) }
+    val search = { text: String ->
+        query = text
+        model.update { it.copy(query = text) }
+    }
     Box(Modifier.fillMaxSize().statusBarsPadding(), contentAlignment = Alignment.TopCenter) {
         Column(Modifier.widthIn(max = MaxContentWidth)) {
             Column(
@@ -118,14 +125,14 @@ fun LibraryScreen(model: LibraryViewModel, onOpen: (String) -> Unit) {
             ) {
                 Text("Library", Modifier.semantics { heading() }, style = MaterialTheme.typography.headlineMedium)
                 OutlinedTextField(
-                    filter.query,
-                    { text -> model.update { it.copy(query = text) } },
+                    query,
+                    search,
                     Modifier.fillMaxWidth(),
                     placeholder = { Text("Search exercises") },
                     leadingIcon = { AppIcon(R.drawable.ic_search, null) },
                     trailingIcon = {
-                        if (filter.query.isNotEmpty()) {
-                            IconButton({ model.update { it.copy(query = "") } }) { AppIcon(R.drawable.ic_close, "Clear search") }
+                        if (query.isNotEmpty()) {
+                            IconButton({ search("") }) { AppIcon(R.drawable.ic_close, "Clear search") }
                         }
                     },
                     singleLine = true,
