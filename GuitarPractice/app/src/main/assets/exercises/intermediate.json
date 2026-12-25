@@ -1,0 +1,357 @@
+[
+  {
+    "id": "m-warm-string-skips", "title": "Chromatic string skips", "level": "intermediate", "skill": "warmup", "minutes": 4,
+    "goal": "Sharpen picking accuracy over wider jumps.",
+    "steps": [
+      "One finger per fret from fret 5. Each finger plays string 6, then string 4.",
+      "Move the pattern across: 5 and 3, 4 and 2, then 3 and 1.",
+      "Keep strict down-up picking through the skips.",
+      "Mute the skipped string with the tip of your fretting finger."
+    ],
+    "tip": "Move your picking hand from the elbow for the jump and from the wrist for the stroke.",
+    "tempo": { "start": 60, "target": 110 },
+    "tab": { "notes": "6.5 4.5 6.6 4.6 6.7 4.7 6.8 4.8 | 5.5 3.5 5.6 3.6 5.7 3.7 5.8 3.8 | 4.5 2.5 4.6 2.6 4.7 2.7 4.8 2.8 | 3.5 1.5 3.6 1.6 3.7 1.7 3.8 1.8" }
+  },
+  {
+    "id": "m-warm-finger-pairs", "title": "Trill pairs", "level": "intermediate", "skill": "warmup", "minutes": 4,
+    "goal": "Strengthen each pair of fingers, especially the weak ones.",
+    "steps": [
+      "Pick only the first note of each beat. Everything else is hammer-ons and pull-offs.",
+      "Bar one uses index and middle, bar two index and ring, bar three index and little finger.",
+      "Add your own fourth bar with ring and little finger.",
+      "Rest for ten seconds between rounds."
+    ],
+    "tip": "Volume should not drop as the trill goes on. If it does, slow down.",
+    "tempo": { "start": 50, "target": 90 },
+    "tab": { "stepsPerBeat": 4, "notes": "3.5 h3.6 p3.5 h3.6 3.5 h3.6 p3.5 h3.6 3.5 h3.6 p3.5 h3.6 3.5 h3.6 p3.5 h3.6 | 3.5 h3.7 p3.5 h3.7 3.5 h3.7 p3.5 h3.7 3.5 h3.7 p3.5 h3.7 3.5 h3.7 p3.5 h3.7 | 3.5 h3.8 p3.5 h3.8 3.5 h3.8 p3.5 h3.8 3.5 h3.8 p3.5 h3.8 3.5 h3.8 p3.5 h3.8" }
+  },
+  {
+    "id": "m-chords-barre-shapes", "title": "Two barre shapes, every chord", "level": "intermediate", "skill": "chords", "minutes": 7,
+    "goal": "Play any major or minor chord anywhere on the neck.",
+    "steps": [
+      "F and Fm come from the open E and Em shapes. Their root is on string 6.",
+      "B and Bm come from the open A and Am shapes. Their root is on string 5.",
+      "Slide each shape up the neck and name the chord from its root note.",
+      "Loop Bm, G, D and A, using a barre for the Bm."
+    ],
+    "tip": "Relax your hand completely between chords. Constant squeezing is what tires you out.",
+    "chords": ["F", "Fm", "B", "Bm"],
+    "tempo": { "start": 60, "target": 100 },
+    "strum": { "pattern": "D-DU-UDU", "progression": ["Bm", "G", "D", "A"] }
+  },
+  {
+    "id": "m-chords-shell-ii-v-i", "title": "Your first jazz progression", "level": "intermediate", "skill": "chords", "minutes": 7,
+    "goal": "Play a smooth ii, V, I in G with compact seventh chords.",
+    "steps": [
+      "Learn Am7, D9 and Gmaj7. Leave out the strings marked X by touching them lightly.",
+      "Look for the smallest movement between shapes. Most notes shift by a fret or less.",
+      "Play four short strums in each bar, letting go of the pressure after each one.",
+      "Move everything up two frets to play it in A."
+    ],
+    "tip": "ii, V, I is the most common progression in jazz. You will meet it in pop and soul as well.",
+    "chords": ["Am7", "D9", "Gmaj7"],
+    "tempo": { "start": 60, "target": 110 },
+    "strum": { "pattern": "D-D-D-D-", "progression": ["Am7", "D9", "Gmaj7", "Gmaj7"] }
+  },
+  {
+    "id": "m-chords-triads", "title": "Triads on three strings", "level": "intermediate", "skill": "chords", "guitars": ["electric"], "minutes": 6,
+    "goal": "Find small, bright chords that cut through a band.",
+    "steps": [
+      "Learn the three shapes on strings 3, 2 and 1.",
+      "Move between C, F and G while staying near frets 5 to 8.",
+      "Say which string has the root in each: C on string 3, F on string 2, G on string 2.",
+      "Play them over a recording in C and leave plenty of space."
+    ],
+    "tip": "If another guitarist is playing open chords, these are what you should play.",
+    "chords": ["C (triad)", "F (triad)", "G (triad)"],
+    "tempo": { "start": 65, "target": 105 },
+    "strum": { "pattern": "D-DU-UDU", "progression": ["C (triad)", "F (triad)", "G (triad)", "C (triad)"] }
+  },
+  {
+    "id": "m-rhythm-offbeat", "title": "Offbeat skank", "level": "intermediate", "skill": "rhythm", "minutes": 5,
+    "goal": "Feel at home playing between everyone else's beats.",
+    "steps": [
+      "Strum only on beats two and four with a short, crisp downstroke.",
+      "Release the pressure straight after the strum so the chord stops dead.",
+      "Tap your foot on one and three. Don't let your strum drift toward it.",
+      "Change from Bm to F barre shapes, or use any barre chords you like."
+    ],
+    "tip": "The silence is part of the rhythm. Aim for chords as short as a hand clap.",
+    "chords": ["Bm", "F"],
+    "tempo": { "start": 70, "target": 130 },
+    "strum": { "pattern": "--D---D-", "progression": ["Bm", "Bm", "F", "F"] }
+  },
+  {
+    "id": "m-rhythm-sixteenth-acoustic", "title": "Sixteenth-note strumming", "level": "intermediate", "skill": "rhythm", "guitars": ["acoustic"], "minutes": 7,
+    "goal": "Play busy, modern acoustic strumming without rushing.",
+    "steps": [
+      "Count \"one e and a, two e and a\". Your hand moves on all sixteen counts.",
+      "Start with muted strings and find the pattern slowly.",
+      "Bring out beats two and four by strumming a little harder.",
+      "Add Em, C, G and D."
+    ],
+    "tip": "Smaller strums are faster strums. Keep the swing about as wide as the strings.",
+    "chords": ["Em", "C", "G", "D"],
+    "tempo": { "start": 50, "target": 90 },
+    "strum": { "stepsPerBeat": 4, "pattern": "D---D-DU-UD-D-DU", "progression": ["Em", "C", "G", "D"] }
+  },
+  {
+    "id": "m-rhythm-funk", "title": "Funk scratches", "level": "intermediate", "skill": "rhythm", "guitars": ["electric"], "minutes": 7,
+    "goal": "Keep a constant sixteenth-note motion with chords popping out of it.",
+    "steps": [
+      "Rest your fretting hand on the strings without pressing and scratch steady sixteenths.",
+      "Hold Dm7 and press down only on the marked strums. The rest are scratches.",
+      "Use a clean sound with the bridge or middle pickup.",
+      "Loop it for two minutes without a break."
+    ],
+    "tip": "The fretting hand makes the rhythm by pressing and releasing. The strumming hand never changes.",
+    "chords": ["Dm7", "G7 (barre)"],
+    "tempo": { "start": 60, "target": 100 },
+    "strum": { "stepsPerBeat": 4, "pattern": "DxxUxxDUxxDUxxxU", "progression": ["Dm7", "G7 (barre)"] }
+  },
+  {
+    "id": "m-picking-travis-changes", "title": "Travis picking through changes", "level": "intermediate", "skill": "picking", "guitars": ["acoustic"], "minutes": 8,
+    "goal": "Hold the alternating bass steady across four chords.",
+    "steps": [
+      "Run the thumb part alone through C, G, Am and F.",
+      "For F, wrap your thumb over the top for the low note, or use a full barre.",
+      "Add the fingers one chord at a time, then join two chords, then all four.",
+      "Bring out the first note on the thinnest string. It is your melody."
+    ],
+    "tip": "Mute the bass strings lightly with the heel of your hand to make the thumb sound like a separate instrument.",
+    "chords": ["C", "G", "Am", "F"],
+    "tempo": { "start": 60, "target": 110 },
+    "tab": { "notes": "5.3+1.0 - 4.2 2.1 5.3 3.0 4.2 - | 6.3+1.3 - 4.0 2.0 6.3 3.0 4.0 - | 5.0+1.0 - 4.2 2.1 5.0 3.2 4.2 - | 6.1+1.1 - 4.3 2.1 6.1 3.2 4.3 -" }
+  },
+  {
+    "id": "m-picking-drop-d", "title": "Drop D fingerpicking", "level": "intermediate", "skill": "picking", "guitars": ["acoustic"], "minutes": 7,
+    "goal": "Discover the deep bass that one retuned string gives you.",
+    "steps": [
+      "Lower string 6 by a whole step to D. It should match open string 4, an octave down.",
+      "Play the D bar and enjoy the low note.",
+      "In this tuning G has its bass at fret 5 of string 6. Reach it with your little finger or thumb.",
+      "Loop D, G, D, A, then tune back up when you finish."
+    ],
+    "tip": "Drop D also puts a full power chord under one finger on the three thickest strings.",
+    "tempo": { "start": 55, "target": 95 },
+    "tab": { "tuning": "drop-d", "notes": "6.0 4.0 3.2 2.3 6.0 4.0 3.2 2.3 | 6.5 4.0 3.0 2.3 6.5 4.0 3.0 2.3 | 6.0 4.0 3.2 2.3 6.0 4.0 3.2 2.3 | 5.0 4.2 3.2 2.2 5.0 4.2 3.2 2.2" }
+  },
+  {
+    "id": "m-picking-hybrid", "title": "Hybrid picking basics", "level": "intermediate", "skill": "picking", "guitars": ["electric"], "minutes": 6,
+    "goal": "Use the pick and your fingers at the same time.",
+    "steps": [
+      "Hold the pick as usual and use your middle and ring fingers for the thinner strings.",
+      "The pick plays the bass notes. The two fingers pluck strings 3 and 2 together.",
+      "Balance the volume so the bass and the pairs match.",
+      "Work through Am, C and G."
+    ],
+    "tip": "The fingers snap the strings a little, which gives the bright attack you hear in country playing.",
+    "chords": ["Am", "C", "G"],
+    "tempo": { "start": 60, "target": 105 },
+    "tab": { "notes": "5.0 3.2+2.1 4.2 3.2+2.1 5.0 3.2+2.1 4.2 3.2+2.1 | 5.3 3.0+2.1 4.2 3.0+2.1 5.3 3.0+2.1 4.2 3.0+2.1 | 6.3 3.0+2.0 4.0 3.0+2.0 6.3 3.0+2.0 4.0 3.0+2.0" }
+  },
+  {
+    "id": "m-lead-blues-lick", "title": "A blues lick that says something", "level": "intermediate", "skill": "lead", "guitars": ["electric"], "minutes": 7,
+    "goal": "Put bends, pull-offs and vibrato together in one phrase.",
+    "steps": [
+      "Bend fret 7 on string 3 up a whole step so it matches fret 5 on string 2.",
+      "Answer with the quick descending notes and a pull-off.",
+      "Land on fret 7 of string 4 with slow, wide vibrato.",
+      "Leave two beats of silence, then play it again with a different ending."
+    ],
+    "tip": "Phrase like you are talking: ask a question, pause, answer it.",
+    "scale": "A minor pentatonic",
+    "tempo": { "start": 55, "target": 90 },
+    "tab": { "notes": "3.7b - 2.5 1.5 2.8 p2.5 3.7 p3.5 | 4.7~ - - - - - - -" }
+  },
+  {
+    "id": "m-lead-speed-loop", "title": "Sixteenth-note speed loop", "level": "intermediate", "skill": "lead", "minutes": 6,
+    "goal": "Build picking speed cleanly with a short loop.",
+    "steps": [
+      "Learn the eight-note loop on the two thinnest strings around fret 5 to 8.",
+      "Keep strict alternate picking, including across the string change.",
+      "Play it at an easy speed four times, then raise the click by four beats per minute.",
+      "When it falls apart, drop back by ten and finish with three perfect loops."
+    ],
+    "tip": "Play short bursts at a higher speed too. Your hands need to know how fast feels.",
+    "scale": "C major",
+    "tempo": { "start": 60, "target": 110 },
+    "tab": { "stepsPerBeat": 4, "notes": "1.8 1.7 1.5 2.8 2.6 2.8 1.5 1.7 1.8 1.7 1.5 2.8 2.6 2.8 1.5 1.7" }
+  },
+  {
+    "id": "m-lead-g-run", "title": "The bluegrass G run", "level": "intermediate", "skill": "lead", "guitars": ["acoustic"], "minutes": 6,
+    "goal": "Play the most famous ending in bluegrass guitar.",
+    "steps": [
+      "Learn the notes: G, A, B flat, B, D, E, then the open G.",
+      "Hammer from fret 1 to fret 2 on string 5 for the characteristic slur.",
+      "Pick down on the beats and up in between.",
+      "Use it at the end of a line in any song in G."
+    ],
+    "tip": "Pick firmly near the soundhole. This run is supposed to be loud.",
+    "tempo": { "start": 70, "target": 130 },
+    "tab": { "notes": "6.3 - 5.0 5.1 h5.2 4.0 4.2 - | 3.0 - 3.0+2.0+1.3 - 3.0+2.0+1.3 - - -" }
+  },
+  {
+    "id": "m-scales-connect-boxes", "title": "Connect two pentatonic boxes", "level": "intermediate", "skill": "scales", "minutes": 7,
+    "goal": "Escape from box one.",
+    "steps": [
+      "Play up box one as far as string 4, then slide from fret 7 to fret 10.",
+      "You are now in box two. Finish the climb there.",
+      "Come back down and slide from 10 to 7 to return.",
+      "Improvise, and make yourself slide into the other box in every phrase."
+    ],
+    "tip": "Look for the note you slide to before you slide.",
+    "scale": "A minor pentatonic",
+    "tempo": { "start": 60, "target": 105 },
+    "tab": { "notes": "6.5 6.8 5.5 5.7 4.5 4.7 s4.10 3.7 | 3.9 2.8 2.10 1.8 1.10 1.8 2.10 2.8 | 3.9 3.7 4.10 s4.7 4.5 5.7 5.5 6.8" }
+  },
+  {
+    "id": "m-scales-three-per-string", "title": "Three notes per string", "level": "intermediate", "skill": "scales", "minutes": 7,
+    "goal": "Learn the scale layout most fast players use.",
+    "steps": [
+      "Use index, middle and little finger on the thicker strings. On the two thinnest, use ring in place of middle.",
+      "Count triplets: one string per beat.",
+      "Accent the first note on each string to keep your place.",
+      "Try it with one pick stroke per string and hammer-ons for the rest."
+    ],
+    "tip": "If fret 3 is too much of a stretch, move everything up to fret 7 and play it in B.",
+    "scale": "G major",
+    "tempo": { "start": 55, "target": 100 },
+    "tab": { "stepsPerBeat": 3, "beatsPerBar": 3, "notes": "6.3 6.5 6.7 5.3 5.5 5.7 4.4 4.5 4.7 | 3.4 3.5 3.7 2.5 2.7 2.8 1.5 1.7 1.8 | 1.8 1.7 1.5 2.8 2.7 2.5 3.7 3.5 3.4 | 4.7 4.5 4.4 5.7 5.5 5.3 6.7 6.5 6.3" }
+  },
+  {
+    "id": "m-scales-dorian", "title": "Dorian: minor with a lift", "level": "intermediate", "skill": "scales", "minutes": 6,
+    "goal": "Hear and use the raised sixth over a minor chord.",
+    "steps": [
+      "Play the A Dorian shape. It is A minor with F# in place of F.",
+      "Find the F# on string 4 fret 4 and on string 2 fret 7. That note gives the mode its colour.",
+      "Loop an Am7 chord on your phone and improvise over it.",
+      "Hold the F# for a whole bar and listen to its effect."
+    ],
+    "tip": "Add F# to your A minor pentatonic licks for an instant change of mood.",
+    "scale": "A Dorian",
+    "chords": ["Am7"],
+    "tempo": { "start": 60, "target": 105 },
+    "tab": { "notes": "6.5 6.7 6.8 5.5 5.7 4.4 4.5 4.7 | 3.4 3.5 3.7 2.5 2.7 2.8 1.5 -" }
+  },
+  {
+    "id": "m-know-numbers", "title": "Chords in every key", "level": "intermediate", "skill": "knowledge", "minutes": 7,
+    "goal": "Name all the chords in a key and describe songs with numbers.",
+    "steps": [
+      "Build a chord on each note of a major scale and the qualities are always: major, minor, minor, major, major, minor, diminished.",
+      "In C: C, Dm, Em, F, G, Am, B diminished.",
+      "Write out the same list for G and for D.",
+      "Work out I, V, vi, IV in three keys and play it. You will recognise it."
+    ],
+    "tip": "Once you think in numbers, changing key for a singer takes seconds."
+  },
+  {
+    "id": "m-know-circle-of-fifths", "title": "The circle of fifths", "level": "intermediate", "skill": "knowledge", "minutes": 6,
+    "goal": "Use one picture to find key signatures and related chords.",
+    "steps": [
+      "Start on C and go up a fifth each time: C, G, D, A, E, B, F#. Each step adds one sharp.",
+      "Go the other way for flats: C, F, B flat, E flat, A flat.",
+      "The neighbours of any key are its IV and V chords.",
+      "Draw the circle from memory."
+    ],
+    "tip": "On the guitar, a fifth up from a string 6 note is on string 5, two frets higher."
+  },
+  {
+    "id": "m-know-caged", "title": "CAGED: one chord, five places", "level": "intermediate", "skill": "knowledge", "minutes": 8,
+    "goal": "See how the open chord shapes map the whole neck.",
+    "steps": [
+      "The open shapes C, A, G, E and D can each be moved up the neck with a barre.",
+      "To play C all the way up, use the C shape at the nut, A shape at fret 3, G shape at 5, E shape at 8 and D shape at 10.",
+      "Find the root notes in each and see how each shape shares notes with the next.",
+      "Do the same for G. It starts with the G shape, then E at fret 3, D at 5, C at 7 and A at 10."
+    ],
+    "tip": "You don't have to play every shape comfortably. The value is in seeing the map.",
+    "chords": ["C", "A", "G", "E", "D"]
+  },
+  {
+    "id": "m-know-intervals", "title": "Intervals you can see", "level": "intermediate", "skill": "knowledge", "minutes": 6,
+    "goal": "Recognise common intervals by shape and by sound.",
+    "steps": [
+      "From a note on string 6 or 5: same fret on the next string is a fourth, and two frets up from there is a fifth.",
+      "An octave is two strings over and two frets up.",
+      "On string 5, a major third is one fret back on string 4. A minor third is two back.",
+      "Play each one, then sing the second note before you play it."
+    ],
+    "tip": "Shapes shift up one fret whenever you cross from string 3 to string 2.",
+    "scale": "C major",
+    "tempo": { "start": 50, "target": 60 },
+    "tab": { "stepsPerBeat": 1, "notes": "5.3 4.3 5.3 4.5 | 5.3 3.5 5.3 4.2" }
+  },
+  {
+    "id": "m-know-by-ear", "title": "Learn a song by ear", "level": "intermediate", "skill": "knowledge", "minutes": 12,
+    "goal": "Work out a song without looking it up.",
+    "steps": [
+      "Choose something simple with a clear bass line.",
+      "Hum the lowest note of each chord, then find it on string 6 or 5. Those are usually the root notes.",
+      "Try major first, then minor, and trust the one that blends.",
+      "Write down the chords and check them against a chart only at the very end."
+    ],
+    "tip": "Slowing the recording to 75 percent in your music or video app helps a great deal."
+  },
+  {
+    "id": "m-know-alternate-tunings", "title": "Explore open G", "level": "intermediate", "skill": "knowledge", "guitars": ["acoustic"], "minutes": 8,
+    "goal": "Use an open tuning to find sounds that standard tuning can't make.",
+    "steps": [
+      "Tune to D G D G B D. Strings 6, 5 and 1 each go down a whole step.",
+      "Strum the open strings. You already have a G chord.",
+      "Barre straight across fret 5 for C and fret 7 for D.",
+      "Leave the outer strings ringing and explore two-finger shapes. Write down any you like."
+    ],
+    "tip": "Tune down to reach open tunings where you can. Going up puts more tension on the strings."
+  },
+  {
+    "id": "m-know-pedals", "title": "Put pedals in order", "level": "intermediate", "skill": "knowledge", "guitars": ["electric"], "minutes": 6,
+    "goal": "Understand what each effect does and where it goes.",
+    "steps": [
+      "A common order is tuner, wah, compressor, overdrive, modulation, delay, reverb.",
+      "Put delay before overdrive, then after it, and hear the repeats turn from mushy to clear.",
+      "Set a delay so its repeats fall exactly on the beat of a metronome.",
+      "Build one rhythm sound and one lead sound and note the settings."
+    ],
+    "tip": "No pedals? Any amp simulator app lets you try the same experiments."
+  },
+  {
+    "id": "m-rep-spanish-romance", "title": "Spanish Romance, opening", "level": "intermediate", "skill": "repertoire", "guitars": ["acoustic"], "minutes": 9,
+    "goal": "Play the first eight bars of a classical guitar favourite.",
+    "steps": [
+      "Ring finger plays the melody on string 1, then middle and index play the open strings 2 and 3.",
+      "Your thumb plays the open bass string on beat one of each bar.",
+      "Bring the melody out. The other notes are accompaniment.",
+      "In bars seven and eight, barre fret 5 and let the open A ring underneath."
+    ],
+    "tip": "Practise the melody alone first so you know what you are trying to bring out.",
+    "scale": "E natural minor",
+    "tempo": { "start": 55, "target": 90 },
+    "tab": { "stepsPerBeat": 3, "beatsPerBar": 3, "notes": "6.0+1.7 2.0 3.0 1.7 2.0 3.0 1.7 2.0 3.0 | 6.0+1.7 2.0 3.0 1.5 2.0 3.0 1.3 2.0 3.0 | 6.0+1.3 2.0 3.0 1.2 2.0 3.0 1.0 2.0 3.0 | 6.0+1.0 2.0 3.0 1.3 2.0 3.0 1.7 2.0 3.0 | 6.0+1.12 2.0 3.0 1.12 2.0 3.0 1.12 2.0 3.0 | 6.0+1.12 2.0 3.0 1.10 2.0 3.0 1.8 2.0 3.0 | 5.0+1.8 2.5 3.5 1.7 2.5 3.5 1.5 2.5 3.5 | 5.0+1.5 2.5 3.5 1.7 2.5 3.5 1.8 2.5 3.5" }
+  },
+  {
+    "id": "m-rep-blues-jam", "title": "Solo over a blues in A", "level": "intermediate", "skill": "repertoire", "guitars": ["electric"], "minutes": 9,
+    "goal": "Improvise a chorus that follows the chords.",
+    "steps": [
+      "Turn on the example. It plays a twelve-bar blues for you to solo over.",
+      "Chorus one: use only three notes from A minor pentatonic. Work on rhythm and space.",
+      "Chorus two: aim for D when the D7 arrives and E when the E7 arrives.",
+      "Chorus three: tell a story. Start low and quiet, and finish high."
+    ],
+    "tip": "Record yourself and listen back the next day. You will like more of it than you expect.",
+    "chords": ["A7", "D7", "E7"],
+    "tempo": { "start": 70, "target": 110 },
+    "strum": { "stepsPerBeat": 3, "pattern": "D-DD-DD-DD-D", "progression": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"] }
+  },
+  {
+    "id": "m-rep-memorise-a-song", "title": "One song, start to finish", "level": "intermediate", "skill": "repertoire", "minutes": 10,
+    "goal": "Have a song you can play anywhere, with no sheet and no stopping.",
+    "steps": [
+      "Choose a song you truly like and write its structure on one line: verse, chorus, verse, bridge and so on.",
+      "Memorise one section at a time, starting with the last one so you always move toward what you know.",
+      "Play it through once without stopping, whatever happens. Note where you stumbled.",
+      "Fix only those spots, then play it for someone or for your phone's camera."
+    ],
+    "tip": "Mark this as nailed once you have played it from memory on two separate days."
+  }
+]
